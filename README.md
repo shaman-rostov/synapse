@@ -13,4 +13,4 @@ toolchain instead of Debian's build on Go 1.24.4; `GOSU_VERSION` is bumped by ha
 Dependabot bumps the pinned base (Synapse minor releases); a major version is a deliberate change. CI starts a
 throwaway SQLite homeserver and checks `/health` before publishing.
 
-Switching: replace `matrixdotorg/synapse:v1.164.2` with `ghcr.io/shaman-rostov/synapse:1.164.2`.
+Switching: replace `matrixdotorg/synapse:v1.167.0` with `ghcr.io/shaman-rostov/synapse:1.167.0`.
